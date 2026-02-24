@@ -1,0 +1,22 @@
+# Generated output files
+*.pdf
+*.docx
+*.html
+
+# Debug / comparison images
+*.png
+
+# Archive folder
+_archive/
+
+# Temp / misc
+*.txt
+__pycache__/
+*.pyc
+.env
+
+# Personal data files (keep only sample)
+resume_data_cn*.json
+resume_data_en*.json
+resume_data_en2.json
+resume_data_en3.json
